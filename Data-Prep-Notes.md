@@ -1,5 +1,5 @@
 
-### DATA 
+### DATA ACQUISITION
 
 Download Lidar/RBGN data using this [script](https://github.com/wri/tree_canopy_fcn/blob/master/scripts/data.py)
 
@@ -16,7 +16,17 @@ python data.py lidar <AOI_NAME>
 python data.py descarteslabs <AOI_NAME> --product naip
 ```
 
-Los Angeles NAIP, for example, will be downloaded here `/DATA/imagery/los_angeles/v1/naip`.
+Taking Los Angeles for example:
+
+* NAIP imagery will be downloaded here `/DATA/imagery/los_angeles/v1/naip`
+* LIDAR imagery will be downloader here `/DATA/imagery/los_angeles/v1/lidar`
+* a CSV of the RGBN downloads will be downloaded here `/DATA/download-csvs`
+
+---
+
+### STATS/DSETS
+
+Now process the data and create datasets similar to here:
 
 
 
