@@ -13,7 +13,7 @@ python data.py tilesets <AOI_NAME>
 python data.py lidar <AOI_NAME>
 
 # get rbgn data (here using naip instead of default):
-python data.py lidar <AOI_NAME> --product naip
+python data.py descarteslabs <AOI_NAME> --product naip
 ```
 
 Los Angeles NAIP, for example, will be downloaded here `/DATA/imagery/los_angeles/v1/naip`.
