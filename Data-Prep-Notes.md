@@ -30,3 +30,11 @@ Now process the data and create datasets similar to here:
 
 
 https://github.com/wri/tree_canopy_fcn/blob/master/nb_archive/DSET_STATS_AND_META.ipynb
+
+---
+
+### RUN PREDICTIONS
+
+```...```
+
+
