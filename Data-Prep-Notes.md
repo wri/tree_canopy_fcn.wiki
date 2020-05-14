@@ -35,6 +35,23 @@ https://github.com/wri/tree_canopy_fcn/blob/master/nb_archive/DSET_STATS_AND_MET
 
 ### RUN PREDICTIONS
 
-```...```
+https://github.com/wri/tree_canopy_fcn/blob/master/scripts/predict.py
+
+---
+
+### UPLOAD TO GCS
+
+```bash
+# from pred dir
+gsutil -m cp *.tif gs://lidar-lulc/GREENSPACE/predictions/p1/belohorizonte/v1/
+echo uri > belohorizonte-uris.csv
+
+echo uri > /home/ericp/tree_canopy_fcn/repo/scripts/belohorizonte-p1-uris.csv
+gsutil ls gs://lidar-lulc/GREENSPACE/predictions/p1/belohorizonte/v1/*.tif >> /home/ericp/tree_canopy_fcn/repo/scripts/belohorizonte-p1-uris.csv
+```
+---
+
+### UPLOAD TO GEE
+
 
 
