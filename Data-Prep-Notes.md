@@ -44,10 +44,28 @@ https://github.com/wri/tree_canopy_fcn/blob/master/scripts/predict.py
 ```bash
 # from pred dir
 gsutil -m cp *.tif gs://lidar-lulc/GREENSPACE/predictions/p1/belohorizonte/v1/
-echo uri > belohorizonte-uris.csv
 
 echo uri > /home/ericp/tree_canopy_fcn/repo/scripts/belohorizonte-p1-uris.csv
 gsutil ls gs://lidar-lulc/GREENSPACE/predictions/p1/belohorizonte/v1/*.tif >> /home/ericp/tree_canopy_fcn/repo/scripts/belohorizonte-p1-uris.csv
+
+
+
+# or
+
+date
+
+
+gsutil -m cp *.tif gs://lidar-lulc/GREENSPACE/predictions/p2-naip/belohorizonte/v1/
+
+date
+
+echo uri > /home/ericp/tree_canopy_fcn/repo/scripts/belohorizonte-p2-naip-uris.csv
+gsutil ls gs://lidar-lulc/GREENSPACE/predictions/p2-naip/belohorizonte/v1/*.tif >> /home/ericp/tree_canopy_fcn/repo/scripts/belohorizonte-p2-naip-uris.csv
+
+date
+
+
+
 ```
 ---
 
