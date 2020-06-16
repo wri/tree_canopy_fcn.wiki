@@ -28,7 +28,8 @@ Taking Los Angeles for example:
 
 Now process the data and create datasets:
 
-https://github.com/wri/tree_canopy_fcn/blob/master/cli/dataset.py
+1. https://github.com/wri/tree_canopy_fcn/blob/master/cli/dataset.py
+2. http://localhost:8080/notebooks/notebooks/ab/GERNERATE_TARGETS-SPOT.ipynb
 
 ---
 
