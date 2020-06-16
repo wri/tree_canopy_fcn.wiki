@@ -26,7 +26,7 @@ Taking Los Angeles for example:
 
 ### STATS/DSETS
 
-Now process the data and create datasets:
+Now create datasets/generate targets:
 
 1. https://github.com/wri/tree_canopy_fcn/blob/master/cli/dataset.py
 2. http://localhost:8080/notebooks/notebooks/ab/GERNERATE_TARGETS-SPOT.ipynb
