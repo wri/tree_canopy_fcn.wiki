@@ -26,10 +26,9 @@ Taking Los Angeles for example:
 
 ### STATS/DSETS
 
-Now process the data and create datasets similar to here:
+Now process the data and create datasets:
 
-
-https://github.com/wri/tree_canopy_fcn/blob/master/nb_archive/DSET_STATS_AND_META.ipynb
+https://github.com/wri/tree_canopy_fcn/blob/master/cli/dataset.py
 
 ---
 
