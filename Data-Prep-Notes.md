@@ -35,9 +35,24 @@ Now create datasets/generate targets:
 
 ### RUN PREDICTIONS
 
-https://github.com/wri/tree_canopy_fcn/blob/master/scripts/predict.py
+```bash
+# dir: epo/cli
+# prediction region_name: predict.<REGION & GEOMETRY>.<RESOLUTION>.<VERSION>.<PRODUCT>
+# get tileset
+python data.py tilesets predict.costa_rica-san_jose.0p5.1.pleiades
+# download input data
+python data.py descarteslabs predict.costa_rica-san_jose.0p5.1.pleiades
+# compute stats for normalization
+python dataset.py predict.costa_rica-san_jose.0p5.1.pleiades
+
+# dir: epo/scripts
+# predict/upload-to-gcs/ingest-to-gee
+. pred_runner_pleiades.sh
+```
 
 ---
+
+
 
 ### UPLOAD TO GCS
 
